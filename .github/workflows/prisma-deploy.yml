@@ -26,4 +26,4 @@ jobs:
       - uses: prisma/cloud-deploy-action@v1
         with:
           module: module.ts
-          build-command: bun run build
+          build-command: bun run build:prisma
